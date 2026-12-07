@@ -16,13 +16,5 @@
 ![Debugging](https://img.shields.io/badge/Debugging-JTAG/GDB-FF6F00)
 ![Protocols](https://img.shields.io/badge/Protocols-I2C/SPI/UART/CAN-FF4088)
 
-## 📊 GitHub Stats
-<div align="center">
-  <a href="https://github.com/JuanP4bl0-c">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=JuanP4bl0-c&show_icons=true&theme=dark&hide_border=true&include_all_commits=true"/>
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanP4bl0-c&layout=compact&theme=dark&hide_border=true&langs_count=6"/>
-  </a>
-</div>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/juan-pablo-rufino-mesquita-b154831a4/))
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:juanpablo.rufinomesquita.infor@gmail.com)
