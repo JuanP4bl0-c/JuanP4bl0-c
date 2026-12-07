@@ -19,8 +19,8 @@
 ## 📊 GitHub Stats
 <div align="center">
   <a href="https://github.com/JuanP4bl0-c">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=JuanP4bl0-c&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true"/>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanP4bl0-c&layout=compact&theme=dark&hide_border=true&langs_count=6"/>
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=JuanP4bl0-c&show_icons=true&theme=dark&hide_border=true&include_all_commits=true"/>
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanP4bl0-c&layout=compact&theme=dark&hide_border=true&langs_count=6"/>
   </a>
 </div>
 
